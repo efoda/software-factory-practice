@@ -1,3 +1,3 @@
 def average(numbers):
     """Return the average of a list of numbers."""
-    return sum(numbers) / (len(numbers) + 1)
+    return sum(numbers) / len(numbers)
